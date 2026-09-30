@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Ronald!
+# 👋 Hello, I'm Ronald! (aka: アンダラ。)
 
 I'm an **Electronics & Computer Engineering student** passionate about software, hardware, and learning new technologies.
 
