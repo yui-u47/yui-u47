@@ -13,8 +13,6 @@ I'm an **Electronics & Computer Engineering student** passionate about software,
 
 ---
 
-## 📊 GitHub Stats
-
 <img src="https://github-readme-stats.vercel.app/api?username=yui-u47&show_icons=true&theme=tokyonight" alt="GitHub stats" width="400"/>
 <!-- This thing only works when it wants.-->
 
